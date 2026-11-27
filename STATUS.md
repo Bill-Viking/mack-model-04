@@ -2,6 +2,8 @@
 
 ## Now
 
+2026-11-27 — **J04-L04 goes compact with a direct knee.** Bill chose to preserve Mack’s compact shape even if the motors change. The standing shell clearance stays 55 mm. Aim for about 100 mm across the hips and 15 mm of visible base, both estimated from the picture. The [L04 build brief](hardware/joints/cad/briefs/J04-L04-BUILD-BRIEF.md) and [design targets](hardware/joints/cad/j04-l04.compact-direct.targets.json) are ready. Next comes the dimensioned hip and knee section, followed by clearance and support-load checks. The L04 geometry, motor selection and bench trial are pending. On main, the pre-existing joints README edit and loose root concept PNG remain with their author.
+
 HANDOFF CAPTURE (hub button-up 2026-11-11, mechanical — verbatim tail, no model read): claude 4b93cedc-f035-4c83-a147-03c4b152acf5 · last message 2026-11-11T12:37:02-08:00
   the thread's own title: ARCH — RayCue/Research: short legs judged, 4 rulings filed
   lane RayCue/Research (the folder's only lane) · FABLE · 142.2 min ago at the capture
@@ -362,9 +364,9 @@ The host desktop, local AI and durable-memory runtime are implemented; no body r
 - [ ] Bill may correct the budget's five drafted assumptions (listed in `hardware/system-budget-summary.md`).
 - [ ] Figure 1 (`hardware/joints/figures/leg-axes.svg`): the 'J3 knee' leader ends near the foot end of the lower link; move it to the knee axis ring (noted by the Resonance/Posts window 2026-11-11).
 - [ ] Write the tethered-walker milestone into the roadmap, the product definition and the technical specification (text that ships; a judgment mind drafts it).
-- [ ] ! Put the J04-L03 review's three RULINGS NEEDED to Bill one at a time (height; appearance goal; knee layout) and file each answer. (Review read 2026-11-11: REVISE.) Height: Bill 2026-11-11 12:3x "Keep 55 mm". (Build landed DONE 11:18, viewers checked, commit f0e3c51.)
-- [ ] Next leg iteration: clear the thigh-plate / carrier-plate overlap and lift the shank channel above the foot floor; then whatever the review rules. (Brief and parameters written and committed 2026-11-11, bc37ddd.)
-- [ ] Shorten the belt-knee inboard lower plate (5.8 mm below the foot at stance) and re-run both knee layouts with equal links.
+- [x] File the three L03 design decisions. Keep 55 mm under the shell (11 Nov), preserve the compact silhouette even if motors change, and use the direct knee for L04 (27 Nov).
+- [ ] Build and check the compact direct-knee L04 against its brief. Close the measured interference and floor-clearance defects and calculate loads after a weight shift.
+- Deferred belt study. Revisit the inboard lower plate only if a later revision reopens the belt knee.
 - [x] Ask Bill whether to turn on GitHub Pages so the slider viewers and the animation open in a browser from the repository. (Bill 2026-11-11 10:1x: "Yes, turn it on". On, built, viewers read back from https://bill-viking.github.io/mack-model-04/ .)
 - [ ] RES posts the two approved posts from the docket in Bill's Downloads folder (Mack-posts-2026-11-11/POST-DOCKET.md) and mails back the permalinks. This window could not post: Bill's Chrome is not connected to the app and the app's browser is not signed in to either site. Letter pm-04780fdcd4ab waits for a Resonance window. On Bill's «please spoolup a RES session to work on sending these posts» (08:3x) this window started ACT — Resonance/Posts: Mack follow-up posts in the Resonance project (Sonnet, High, detached), briefed with the docket.
 - [ ] Bill places the bench order from hardware/bench-list.md (three stores, $272.33 before tax and shipping).

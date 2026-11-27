@@ -1,0 +1,22 @@
+{
+  "revision": "J04-L04",
+  "stage": "design targets",
+  "previous_parameters": "j04-l03.base-short.json",
+  "stance": {
+    "floor_to_shell_underside_mm": 55,
+    "knee_drive": "direct",
+    "priority": "preserve the compact silhouette even if the motors change"
+  },
+  "picture_guides": {
+    "visible_base_depth_below_shell_mm": 15,
+    "outside_width_across_hips_mm": 100,
+    "reference": "../../../concepts/raycue-build-target.png",
+    "precision": "approximate visual guides"
+  },
+  "proposed_acceptance_checks": {
+    "carrier_to_thigh_overlap_mm3": 0,
+    "minimum_nonfoot_floor_clearance_mm": 1.5,
+    "minimum_static_support_margin_before_each_foot_lift_mm": 5
+  },
+  "motor_selection": null
+}
