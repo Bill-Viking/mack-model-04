@@ -258,5 +258,11 @@ Checked 2026-10-21. Reference links only; no new upstream code or CAD was import
   document learned locomotion and recovery work. They inform later simulation and
   model validation. No policy from that work is installed or trained for Mack.
 
+## Future leg-joint ideas
+
+- [Video shared by Bill](https://youtu.be/6EtXycVGJg4?is=04YcvKmYt2T3UkTR).
+  Bill’s note: “Additional joint idea. Not for first build necessarily but an idea”.
+  Saved for future research. The first tethered walking prototype keeps its current scope.
+
 See [integration](../integration-plan.md), [measurements](../measurements.csv),
 [product requirements](../../docs/product-spec.md) and [roadmap](../../docs/roadmap.md).
