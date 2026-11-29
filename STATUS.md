@@ -2,6 +2,29 @@
 
 ## Now
 
+HANDOFF CAPTURE (hub button-up 2026-11-29, mechanical — verbatim tail, no model read): codex rollout-2026-11-29T05-37-45-01a22786-a69b-7c71-beb3-48dd716f8df9 · last message 2026-11-29T08:55:27-08:00
+  the thread's own title: ACT — RayCue/Ideas: future form factor
+  lane RayCue/Research (the folder's only lane) · ASTRA · 365.5 min ago at the capture
+  the repo, read before this capture: 1 tracked change(s) not carried: hardware/joints/README.md · 1 untracked, not carried: ChatGPT Image Oct 19, 2026, 11_03_05 AM.png
+  the last exchange, verbatim:
+  --- [2026-11-29T13:40:51.930Z] ASSISTANT
+  **MACK** `MAC · ASTRA · XHIGH` — Noted · [#85](</Users/bill/Exocortex/IDEAS.md:92>) · Tuesday judges it. [Photo saved on the Mac](</Users/bill/Projects/RayCue Mac/private-media/form-factors/2026-11-29-hovering-robot.jpg>).
+
+  --- [2026-11-29T16:55:02.461Z] USER
+  please continue
+
+  --- [2026-11-29T16:55:09.860Z] ASSISTANT
+  I’ll check where the form-factor note landed and what the project handoff lists next.
+
+  --- [2026-11-29T16:55:27.689Z] ASSISTANT
+  **MACK** `MAC · ASTRA · XHIGH`
+
+  The hovering robot is saved as [idea #85](/Users/bill/Exocortex/IDEAS.md:92), with the [reference photo on the Mac](</Users/bill/Projects/RayCue Mac/private-media/form-factors/2026-11-29-hovering-robot.jpg>).
+
+  Did you mean to explore that future shape, or pick up Mack’s current build by drawing the compact hip and knee to scale?
+  this block quotes; it does not explain. A session with a model may upgrade it to plain words (`buttonup.py capture --work-order`).
+
+
 2026-11-27 — **J04-L04 goes compact with a direct knee.** Bill chose to preserve Mack’s compact shape even if the motors change. The standing shell clearance stays 55 mm. Aim for about 100 mm across the hips and 15 mm of visible base, both estimated from the picture. The [L04 build brief](hardware/joints/cad/briefs/J04-L04-BUILD-BRIEF.md) and [design targets](hardware/joints/cad/j04-l04.compact-direct.targets.json) are ready. Next comes the dimensioned hip and knee section, followed by clearance and support-load checks. The L04 geometry, motor selection and bench trial are pending. On main, the pre-existing joints README edit and loose root concept PNG remain with their author.
 
 HANDOFF CAPTURE (hub button-up 2026-11-11, mechanical — verbatim tail, no model read): claude 4b93cedc-f035-4c83-a147-03c4b152acf5 · last message 2026-11-11T12:37:02-08:00
