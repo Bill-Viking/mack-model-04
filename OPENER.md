@@ -1,6 +1,7 @@
 lane: RayCue/Research
 written: 2026-11-27T12:48:17-08:00
 by: ACT — RayCue/Research: Mack leg iteration L04
+captured: 2026-12-10T15:46:47-08:00 · tools/buttonup.py on the MAC · the session "ACT — RayCue/Voice: share Mack’s approved SAL reference" ran after this opener and was captured (last message 2026-12-09T12:56:08-08:00) · its record: RayCue Mac/STATUS.md § HANDOFF CAPTURE (hub button-up 2026-12-10) · next sitting: the next
 captured: 2026-11-29T15:01:07-08:00 · tools/buttonup.py on the MAC · the session "ACT — RayCue/Ideas: future form factor" ran after this opener and was captured (last message 2026-11-29T08:55:27-08:00) · its record: RayCue Mac/STATUS.md § HANDOFF CAPTURE (hub button-up 2026-11-29) · next sitting: the next
 on: MAC
 head: 9c627fe (before this design decision commit)
@@ -11,6 +12,8 @@ depends_on: eligible build capacity
 open_in: /Users/bill/Projects/RayCue Mac · RayCue Mac · ACT — RayCue/Research: build Mack’s compact direct leg · fresh session
 model: Sol for the CAD build, independent judge for the result
 ---
+CAPTURE NOTE (hub button-up 2026-12-10): the session "ACT — RayCue/Voice: share Mack’s approved SAL reference" ran after this opener was written and was captured from the outside, not closed by its own hand. Read its HANDOFF CAPTURE block in STATUS first; this is the next sitting. The prompt below was written before that session ran.
+
 CAPTURE NOTE (hub button-up 2026-11-29): the session "ACT — RayCue/Ideas: future form factor" ran after this opener was written and was captured from the outside, not closed by its own hand. Read its HANDOFF CAPTURE block in STATUS first; this is the next sitting. The prompt below was written before that session ran.
 
 read the project status/memory first. Open the 27 November STATUS entry, the build-target picture, and hardware/joints/cad/briefs/J04-L04-BUILD-BRIEF.md. Bill settled the three choices. Keep 55 mm under the shell, preserve the compact silhouette even if motors change, and build the direct knee next. The 100 mm hips and 15 mm visible base are picture estimates. The direct-knee section, CAD model, real motor fit and bench trial are still pending.

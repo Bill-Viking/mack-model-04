@@ -2,6 +2,39 @@
 
 ## Now
 
+HANDOFF CAPTURE (hub button-up 2026-12-10, mechanical — verbatim tail, no model read): codex rollout-2026-11-29T05-37-45-01a22786-a69b-7c71-beb3-48dd716f8df9 · last message 2026-12-09T12:56:08-08:00
+  the thread's own title: ACT — RayCue/Voice: share Mack’s approved SAL reference
+  lane RayCue/Research (the folder's only lane) · ASTRA · 1608.5 min ago at the capture
+  the repo, read before this capture: 1 untracked, not carried: ChatGPT Image Oct 19, 2026, 11_03_05 AM.png
+  the last exchange, verbatim:
+  --- [2026-12-09T20:53:58.526Z] ASSISTANT
+  Mack’s voice is available. The 6.25-second greeting matches the recording you approved byte for byte. I’ll send the Iris session the local recording and the light-echo settings.
+
+  --- [2026-12-09T20:54:42.574Z] ASSISTANT
+  **MACK** `MAC · ASTRA · XHIGH`
+
+  **Sent to Iris.** The session received the location of our approved SAL recording and its exact voice settings.
+
+  [Listen to Mack’s approved voice](</Users/bill/Projects/RayCue Mac/runtime/voice/approved/mack-voice-v1/audition.wav>)
+
+  ### Where we are with Mack
+
+  - **Voice** — Locked in. The light-echo version is verified.
+  - **Intelligence** — Local conversation, speech recognition and persistent memory are working.
+  - **Body** — The compact walking Mac remains our design target.
+  - **Next build** — Model the smaller hip and direct-drive knee, then test one loaded leg.
+  - **Future designs** — Your hovering robot concept is saved as idea #85.
+
+  Our first physical mile …[+45 chars]
+
+  --- [2026-12-09T20:56:06.181Z] USER
+  I think it revceivee d
+
+  --- [2026-12-09T20:56:08.946Z] ASSISTANT
+  Yes, I confirmed the Iris session received Mack’s approved SAL voice reference and settings.
+  this block quotes; it does not explain. A session with a model may upgrade it to plain words (`buttonup.py capture --work-order`).
+
+
 HANDOFF CAPTURE (hub button-up 2026-11-29, mechanical — verbatim tail, no model read): codex rollout-2026-11-29T05-37-45-01a22786-a69b-7c71-beb3-48dd716f8df9 · last message 2026-11-29T08:55:27-08:00
   the thread's own title: ACT — RayCue/Ideas: future form factor
   lane RayCue/Research (the folder's only lane) · ASTRA · 365.5 min ago at the capture
